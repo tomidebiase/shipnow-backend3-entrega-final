@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.test.example
+!.env.production.example
+logs/
+uploads/
+coverage/
+*.log
+*.tmp
+*.bak
+.DS_Store
+!.env.production.example
+*.tmp
+*.bak
